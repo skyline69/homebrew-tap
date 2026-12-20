@@ -1,6 +1,6 @@
 cask "tron" do
-  version "0.5.2"
-  sha256 "c8841c2af1a78cd7e7b614712f26fdbb8af6f621322ec2d978bbed6806ffc04b"
+  version "0.5.3"
+  sha256 "0f5471e0c6122ede23d8e7531d94a94389e113b9d9d5b9a5badb8edc0749c898"
 
   url "https://github.com/skyline69/tron-terminal/releases/download/v#{version}/tron-#{version}-macos.dmg"
   name "tron"
